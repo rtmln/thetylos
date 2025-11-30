@@ -1,0 +1,107 @@
+[
+  {
+    "token": "about",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "about"
+    }
+  },
+  {
+    "token": "at",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "at"
+    }
+  },
+  {
+    "token": "for",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "for"
+    }
+  },
+  {
+    "token": "from",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "from"
+    }
+  },
+  {
+    "token": "in",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "in"
+    }
+  },
+  {
+    "token": "of",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "of"
+    }
+  },
+  {
+    "token": "on",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "on"
+    }
+  },
+  {
+    "token": "to",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "to"
+    }
+  },
+  {
+    "token": "with",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "with"
+    }
+  },
+  {
+    "token": "around",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "around"
+    }
+  },
+  {
+    "token": "by",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "by"
+    }
+  },
+  {
+    "token": "over",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "over"
+    }
+  },
+  {
+    "token": "during",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "during"
+    }
+  },
+  {
+    "token": "through",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "through"
+    }
+  },
+  {
+    "token": "under",
+    "grammarToken": {
+      "type": "PREPOSITION",
+      "value": "under"
+    }
+  }
+]

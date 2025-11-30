@@ -1,0 +1,1192 @@
+[
+  {
+    "token": "beautiful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "beautiful"
+    }
+  },
+  {
+    "token": "happy",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "happy"
+    }
+  },
+  {
+    "token": "quick",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "quick"
+    }
+  },
+  {
+    "token": "tall",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "tall"
+    }
+  },
+  {
+    "token": "smart",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "smart"
+    }
+  },
+  {
+    "token": "sad",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "sad"
+    }
+  },
+  {
+    "token": "excited",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "excited"
+    }
+  },
+  {
+    "token": "tired",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "tired"
+    }
+  },
+  {
+    "token": "thick",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "thick"
+    }
+  },
+  {
+    "token": "busy",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "busy"
+    }
+  },
+  {
+    "token": "fun",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "fun"
+    }
+  },
+  {
+    "token": "great",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "great"
+    }
+  },
+  {
+    "token": "awesome",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "awesome"
+    }
+  },
+  {
+    "token": "nice",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "nice"
+    }
+  },
+  {
+    "token": "fantastic",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "fantastic"
+    }
+  },
+  {
+    "token": "familiar",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "familiar"
+    }
+  },
+  {
+    "token": "amazing",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "amazing"
+    }
+  },
+  {
+    "token": "easy",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "easy"
+    }
+  },
+  {
+    "token": "difficult",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "difficult"
+    }
+  },
+  {
+    "token": "hard",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "hard"
+    }
+  },
+  {
+    "token": "simple",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "simple"
+    }
+  },
+  {
+    "token": "challenging",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "challenging"
+    }
+  },
+  {
+    "token": "cute",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "cute"
+    }
+  },
+  {
+    "token": "good",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "good"
+    }
+  },
+  {
+    "token": "new",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "new"
+    }
+  },
+  {
+    "token": "first",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "first"
+    }
+  },
+  {
+    "token": "last",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "last"
+    }
+  },
+  {
+    "token": "long",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "long"
+    }
+  },
+  {
+    "token": "little",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "little"
+    }
+  },
+  {
+    "token": "own",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "own"
+    }
+  },
+  {
+    "token": "other",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "other"
+    }
+  },
+  {
+    "token": "old",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "old"
+    }
+  },
+  {
+    "token": "right",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "right"
+    }
+  },
+  {
+    "token": "big",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "big"
+    }
+  },
+  {
+    "token": "high",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "high"
+    }
+  },
+  {
+    "token": "different",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "different"
+    }
+  },
+  {
+    "token": "small",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "small"
+    }
+  },
+  {
+    "token": "large",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "large"
+    }
+  },
+  {
+    "token": "next",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "next"
+    }
+  },
+  {
+    "token": "early",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "early"
+    }
+  },
+  {
+    "token": "young",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "young"
+    }
+  },
+  {
+    "token": "important",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "important"
+    }
+  },
+  {
+    "token": "few",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "few"
+    }
+  },
+  {
+    "token": "public",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "public"
+    }
+  },
+  {
+    "token": "bad",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "bad"
+    }
+  },
+  {
+    "token": "same",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "same"
+    }
+  },
+  {
+    "token": "able",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "able"
+    }
+  },
+  {
+    "token": "strong",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "strong"
+    }
+  },
+  {
+    "token": "possible",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "possible"
+    }
+  },
+  {
+    "token": "whole",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "whole"
+    }
+  },
+  {
+    "token": "free",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "free"
+    }
+  },
+  {
+    "token": "military",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "military"
+    }
+  },
+  {
+    "token": "true",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "true"
+    }
+  },
+  {
+    "token": "federal",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "federal"
+    }
+  },
+  {
+    "token": "international",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "international"
+    }
+  },
+  {
+    "token": "full",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "full"
+    }
+  },
+  {
+    "token": "special",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "special"
+    }
+  },
+  {
+    "token": "clear",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "clear"
+    }
+  },
+  {
+    "token": "recent",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "recent"
+    }
+  },
+  {
+    "token": "sure",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "sure"
+    }
+  },
+  {
+    "token": "certain",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "certain"
+    }
+  },
+  {
+    "token": "open",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "open"
+    }
+  },
+  {
+    "token": "white",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "white"
+    }
+  },
+  {
+    "token": "likely",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "likely"
+    }
+  },
+  {
+    "token": "entire",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "entire"
+    }
+  },
+  {
+    "token": "major",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "major"
+    }
+  },
+  {
+    "token": "common",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "common"
+    }
+  },
+  {
+    "token": "serious",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "serious"
+    }
+  },
+  {
+    "token": "ready",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "ready"
+    }
+  },
+  {
+    "token": "economic",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "economic"
+    }
+  },
+  {
+    "token": "financial",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "financial"
+    }
+  },
+  {
+    "token": "red",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "red"
+    }
+  },
+  {
+    "token": "medical",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "medical"
+    }
+  },
+  {
+    "token": "traditional",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "traditional"
+    }
+  },
+  {
+    "token": "blue",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "blue"
+    }
+  },
+  {
+    "token": "democratic",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "democratic"
+    }
+  },
+  {
+    "token": "dark",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "dark"
+    }
+  },
+  {
+    "token": "various",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "various"
+    }
+  },
+  {
+    "token": "close",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "close"
+    }
+  },
+  {
+    "token": "legal",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "legal"
+    }
+  },
+  {
+    "token": "religious",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "religious"
+    }
+  },
+  {
+    "token": "cold",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "cold"
+    }
+  },
+  {
+    "token": "final",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "final"
+    }
+  },
+  {
+    "token": "main",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "main"
+    }
+  },
+  {
+    "token": "green",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "green"
+    }
+  },
+  {
+    "token": "huge",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "huge"
+    }
+  },
+  {
+    "token": "popular",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "popular"
+    }
+  },
+  {
+    "token": "cultural",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "cultural"
+    }
+  },
+  {
+    "token": "critical",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "critical"
+    }
+  },
+  {
+    "token": "hot",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "hot"
+    }
+  },
+  {
+    "token": "powerful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "powerful"
+    }
+  },
+  {
+    "token": "available",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "available"
+    }
+  },
+  {
+    "token": "personal",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "personal"
+    }
+  },
+  {
+    "token": "alone",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "alone"
+    }
+  },
+  {
+    "token": "low",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "low"
+    }
+  },
+  {
+    "token": "national",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "national"
+    }
+  },
+  {
+    "token": "black",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "black"
+    }
+  },
+  {
+    "token": "blank",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "blank"
+    }
+  },
+  {
+    "token": "political",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "political"
+    }
+  },
+  {
+    "token": "social",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "social"
+    }
+  },
+  {
+    "token": "late",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "late"
+    }
+  },
+  {
+    "token": "natural",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "natural"
+    }
+  },
+  {
+    "token": "significant",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "significant"
+    }
+  },
+  {
+    "token": "similar",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "similar"
+    }
+  },
+  {
+    "token": "dead",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "dead"
+    }
+  },
+  {
+    "token": "central",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "central"
+    }
+  },
+  {
+    "token": "top",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "top"
+    }
+  },
+  {
+    "token": "successful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "successful"
+    }
+  },
+  {
+    "token": "fast",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "fast"
+    }
+  },
+  {
+    "token": "short",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "short"
+    }
+  },
+  {
+    "token": "wrong",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "wrong"
+    }
+  },
+  {
+    "token": "best",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "best"
+    }
+  },
+  {
+    "token": "better",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "better"
+    }
+  },
+  {
+    "token": "worse",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "worse"
+    }
+  },
+  {
+    "token": "worst",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "worst"
+    }
+  },
+  {
+    "token": "quiet",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "quiet"
+    }
+  },
+  {
+    "token": "loud",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "loud"
+    }
+  },
+  {
+    "token": "bright",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "bright"
+    }
+  },
+  {
+    "token": "light",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "light"
+    }
+  },
+  {
+    "token": "heavy",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "heavy"
+    }
+  },
+  {
+    "token": "clean",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "clean"
+    }
+  },
+  {
+    "token": "steady",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "steady"
+    }
+  },
+  {
+    "token": "gentle",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "gentle"
+    }
+  },
+  {
+    "token": "interesting",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "interesting"
+    }
+  },
+  {
+    "token": "exact",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "exact"
+    }
+  },
+  {
+    "token": "correct",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "correct"
+    }
+  },
+  {
+    "token": "valid",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "valid"
+    }
+  },
+  {
+    "token": "weak",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "weak"
+    }
+  },
+  {
+    "token": "effective",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "effective"
+    }
+  },
+  {
+    "token": "diverse",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "diverse"
+    }
+  },
+  {
+    "token": "organized",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "organized"
+    }
+  },
+  {
+    "token": "complex",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "complex"
+    }
+  },
+  {
+    "token": "excellent",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "excellent"
+    }
+  },
+  {
+    "token": "poor",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "poor"
+    }
+  },
+  {
+    "token": "playful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "playful"
+    }
+  },
+  {
+    "token": "reliable",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "reliable"
+    }
+  },
+  {
+    "token": "fresh",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "fresh"
+    }
+  },
+  {
+    "token": "friendly",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "friendly"
+    }
+  },
+  {
+    "token": "much",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "much"
+    }
+  },
+  {
+    "token": "extra",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "extra"
+    }
+  },
+  {
+    "token": "specific",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "specific"
+    }
+  },
+  {
+    "token": "developed",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "developed"
+    }
+  },
+  {
+    "token": "absolute",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "absolute"
+    }
+  },
+  {
+    "token": "limited",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "limited"
+    }
+  },
+  {
+    "token": "loving",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "loving"
+    }
+  },
+  {
+    "token": "caring",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "caring"
+    }
+  },
+  {
+    "token": "wonderful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "wonderful"
+    }
+  },
+  {
+    "token": "wooden",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "wooden"
+    }
+  },
+  {
+    "token": "locked",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "locked"
+    }
+  },
+  {
+    "token": "lazy",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "lazy"
+    }
+  },
+  {
+    "token": "expensive",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "expensive"
+    }
+  },
+  {
+    "token": "narrow",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "narrow"
+    }
+  },
+  {
+    "token": "useful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "useful"
+    }
+  },
+  {
+    "token": "relevant",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "relevant"
+    }
+  },
+  {
+    "token": "accurate",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "accurate"
+    }
+  },
+  {
+    "token": "active",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "active"
+    }
+  },
+  {
+    "token": "brilliant",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "brilliant"
+    }
+  },
+  {
+    "token": "creative",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "creative"
+    }
+  },
+  {
+    "token": "experienced",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "experienced"
+    }
+  },
+  {
+    "token": "helpful",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "helpful"
+    }
+  },
+  {
+    "token": "kind",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "kind"
+    }
+  },
+  {
+    "token": "strict",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "strict"
+    }
+  },
+  {
+    "token": "round",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "round"
+    }
+  },
+  {
+    "token": "comfortable",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "comfortable"
+    }
+  },
+  {
+    "token": "soft",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "soft"
+    }
+  },
+  {
+    "token": "mobile",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "mobile"
+    }
+  },
+  {
+    "token": "delicious",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "delicious"
+    }
+  },
+  {
+    "token": "healthy",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "healthy"
+    }
+  },
+  {
+    "token": "unusual",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "unusual"
+    }
+  },
+  {
+    "token": "unique",
+    "grammarToken": {
+      "type": "ADJECTIVE",
+      "value": "unique"
+    }
+  }
+]

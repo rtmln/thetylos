@@ -1,0 +1,869 @@
+[
+  {
+    "token": "object",
+    "singular": "object",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "person",
+    "singular": "person",
+    "plural": "people",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "ice-cream",
+    "singular": "ice-cream",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "sunset",
+    "singular": "sunset",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "guitar",
+    "singular": "guitar",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "music",
+    "singular": "music",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "book",
+    "singular": "book",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "homework",
+    "singular": "homework",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "project",
+    "singular": "project",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "day",
+    "singular": "day",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "meal",
+    "singular": "meal",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "hour",
+    "singular": "hour",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "week",
+    "singular": "week",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "museum",
+    "singular": "museum",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "dinner",
+    "singular": "dinner",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "party",
+    "singular": "party",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "breakfast",
+    "singular": "breakfast",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "game",
+    "singular": "game",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "afternoon",
+    "singular": "afternoon",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "cake",
+    "singular": "cake",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "letter",
+    "singular": "letter",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "morning",
+    "singular": "morning",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "gift",
+    "singular": "gift",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "flower",
+    "singular": "flower",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "spring",
+    "singular": "spring",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "song",
+    "singular": "song",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "birthday",
+    "singular": "birthday",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "dog",
+    "singular": "dog",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "restaurant",
+    "singular": "restaurant",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "park",
+    "singular": "park",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "grandmother",
+    "singular": "grandmother",
+    "firstPhoneme": "CONSONANT",
+    "registers": [
+      "FORMAL",
+      "STANDARD"
+    ],
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "grandma",
+    "singular": "grandma",
+    "firstPhoneme": "CONSONANT",
+    "registers": [
+      "INFORMAL"
+    ],
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "granny",
+    "singular": "granny",
+    "firstPhoneme": "CONSONANT",
+    "registers": [
+      "FAMILIAR"
+    ],
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "grandfather",
+    "singular": "grandfather",
+    "firstPhoneme": "CONSONANT",
+    "registers": [
+      "FORMAL",
+      "STANDARD"
+    ],
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "grandpa",
+    "singular": "grandpa",
+    "firstPhoneme": "CONSONANT",
+    "registers": [
+      "INFORMAL"
+    ],
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "home",
+    "singular": "home",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "school",
+    "singular": "school",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "company",
+    "singular": "company",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "student",
+    "singular": "student",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "warmth",
+    "singular": "warmth",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "time",
+    "singular": "time",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "year",
+    "singular": "year",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "way",
+    "singular": "way",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "man",
+    "singular": "man",
+    "plural": "men",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "woman",
+    "singular": "woman",
+    "plural": "women",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "child",
+    "singular": "child",
+    "plural": "children",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "world",
+    "singular": "world",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "life",
+    "singular": "life",
+    "plural": "lives",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "hand",
+    "singular": "hand",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "part",
+    "singular": "part",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "place",
+    "singular": "place",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "case",
+    "singular": "case",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "work",
+    "singular": "work",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE",
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "number",
+    "singular": "number",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "point",
+    "singular": "point",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "government",
+    "singular": "government",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "fact",
+    "singular": "fact",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "group",
+    "singular": "group",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "problem",
+    "singular": "problem",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "service",
+    "singular": "service",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "room",
+    "singular": "room",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "family",
+    "singular": "family",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "water",
+    "singular": "water",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "money",
+    "singular": "money",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "area",
+    "singular": "area",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "state",
+    "singular": "state",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "city",
+    "singular": "city",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "country",
+    "singular": "country",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "power",
+    "singular": "power",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "question",
+    "singular": "question",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "night",
+    "singular": "night",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE",
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "mother",
+    "singular": "mother",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "father",
+    "singular": "father",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "friend",
+    "singular": "friend",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "house",
+    "singular": "house",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "office",
+    "singular": "office",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "door",
+    "singular": "door",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "car",
+    "singular": "car",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "street",
+    "singular": "street",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "information",
+    "singular": "information",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "UNCOUNTABLE"
+    ]
+  },
+  {
+    "token": "idea",
+    "singular": "idea",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "teacher",
+    "singular": "teacher",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "table",
+    "singular": "table",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "chair",
+    "singular": "chair",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "computer",
+    "singular": "computer",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "phone",
+    "singular": "phone",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "food",
+    "singular": "food",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE",
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "coffee",
+    "singular": "coffee",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE",
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "tea",
+    "singular": "tea",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE",
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "name",
+    "singular": "name",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "story",
+    "singular": "story",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "paper",
+    "singular": "paper",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "UNCOUNTABLE",
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "head",
+    "singular": "head",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "eye",
+    "singular": "eye",
+    "firstPhoneme": "VOWEL",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "face",
+    "singular": "face",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "month",
+    "singular": "month",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "minute",
+    "singular": "minute",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "job",
+    "singular": "job",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "cat",
+    "singular": "cat",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "boy",
+    "singular": "boy",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "girl",
+    "singular": "girl",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "brother",
+    "singular": "brother",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "sister",
+    "singular": "sister",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  },
+  {
+    "token": "word",
+    "singular": "word",
+    "firstPhoneme": "CONSONANT",
+    "countabilities": [
+      "COUNTABLE"
+    ]
+  }
+]

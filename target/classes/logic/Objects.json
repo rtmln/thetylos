@@ -1,0 +1,4022 @@
+[
+  {
+    "token": "object",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "object"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "exist": 0.0,
+      "represent": 0.0
+    },
+    "actionsUpon": {
+      "represent": 0.0
+    },
+    "parents": {},
+    "relations": {},
+    "actionUponObjects": {},
+    "compatibleAdjectives": {},
+    "compatibleDeterminers": {}
+  },
+  {
+    "token": "person",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "person"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "like": 0.0,
+      "love": 0.0,
+      "enjoy": 0.0,
+      "play": 0.0,
+      "work": 0.0,
+      "visit": 0.0,
+      "complete": 0.0,
+      "travel": 0.0,
+      "help": 0.0,
+      "celebrate": 0.0,
+      "arrive": 0.0,
+      "walk": 0.0,
+      "wait": 0.0,
+      "want": 0.0,
+      "laugh": 0.0,
+      "read": 0.0,
+      "sleep": 0.0,
+      "go": 0.0,
+      "leave": 0.0,
+      "eat": 0.0,
+      "sing": 0.0,
+      "have": 0.0,
+      "do": 0.0,
+      "finish": 0.0,
+      "cook": 0.0,
+      "swim": 0.0,
+      "dance": 0.0
+    },
+    "actionsUpon": {
+      "help": 0.0,
+      "teach": 0.0,
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {
+      "guitar": 0.08,
+      "song": 0.08,
+      "music": 0.08,
+      "book": 0.08,
+      "game": 0.08,
+      "gift": 0.08,
+      "letter": 0.08,
+      "flower": 0.08,
+      "dog": 0.08,
+      "cake": 0.08,
+      "ice-cream": 0.08,
+      "breakfast": 0.08,
+      "dinner": 0.08
+    },
+    "compatibleAdjectives": {
+      "happy": 0.15,
+      "smart": 0.15,
+      "nice": 0.15,
+      "great": 0.15,
+      "busy": 0.1,
+      "tired": 0.1,
+      "tall": 0.1,
+      "excited": 0.1
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.25,
+      "this": 0.15,
+      "that": 0.15,
+      "some": 0.15
+    }
+  },
+  {
+    "token": "ice-cream",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "ice-cream"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "eat": 0.0,
+      "want": 0.0,
+      "buy": 0.0,
+      "have": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "great": 0.3,
+      "fantastic": 0.2,
+      "amazing": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "some": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "sunset",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "sunset"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "look": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "at": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.4,
+      "fantastic": 0.2,
+      "amazing": 0.2,
+      "great": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "a": 0.3,
+      "this": 0.15,
+      "that": 0.15
+    }
+  },
+  {
+    "token": "guitar",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "guitar"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "play": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.3,
+      "great": 0.3,
+      "nice": 0.2,
+      "awesome": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.3
+    }
+  },
+  {
+    "token": "music",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "music"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "love": 0.0,
+      "listen": 0.0,
+      "play": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.25,
+      "great": 0.2,
+      "fantastic": 0.2,
+      "amazing": 0.15,
+      "nice": 0.1,
+      "fun": 0.1
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "this": 0.3,
+      "that": 0.3
+    }
+  },
+  {
+    "token": "book",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "book"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "study": 0.0,
+      "read": 0.0,
+      "finish": 0.0,
+      "love": 0.0,
+      "write": 0.0,
+      "buy": 0.0,
+      "find": 0.0,
+      "open": 0.0,
+      "close": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.33,
+      "for": 0.33,
+      "with": 0.33
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "nice": 0.2,
+      "fantastic": 0.2,
+      "amazing": 0.15,
+      "fun": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "homework",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "homework"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "help": 0.0
+    },
+    "actionsUpon": {
+      "complete": 0.0,
+      "do": 0.0,
+      "finish": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "easy": 0.2,
+      "difficult": 0.2,
+      "hard": 0.2,
+      "simple": 0.2,
+      "challenging": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "my": 0.3,
+      "your": 0.2,
+      "this": 0.15
+    }
+  },
+  {
+    "token": "project",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "project"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "complete": 0.0,
+      "deliver": 0.0,
+      "do": 0.0,
+      "finish": 0.0,
+      "expand": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.4,
+      "nice": 0.3,
+      "busy": 0.3
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.3,
+      "this": 0.25,
+      "my": 0.2
+    }
+  },
+  {
+    "token": "day",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "day"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0,
+      "pass": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "enjoy": 0.0,
+      "celebrate": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "nice": 0.25,
+      "busy": 0.2,
+      "fun": 0.15,
+      "beautiful": 0.15
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "this": 0.25,
+      "that": 0.25
+    }
+  },
+  {
+    "token": "meal",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "meal"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0
+    },
+    "actionsUpon": {
+      "cook": 0.0,
+      "eat": 0.0,
+      "have": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.5,
+      "great": 0.5
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "some": 0.2
+    }
+  },
+  {
+    "token": "hour",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "hour"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "pass": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "wait": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "busy": 0.5,
+      "quick": 0.5
+    },
+    "compatibleDeterminers": {
+      "an": 0.3,
+      "the": 0.3,
+      "one": 0.2,
+      "several": 0.2
+    }
+  },
+  {
+    "token": "week",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "week"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0,
+      "pass": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "busy": 0.4,
+      "great": 0.3,
+      "nice": 0.3
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "this": 0.25,
+      "that": 0.25
+    }
+  },
+  {
+    "token": "museum",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "museum"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "open": 0.0,
+      "close": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "in": 0.25,
+      "at": 0.25,
+      "from": 0.25
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "fantastic": 0.25,
+      "amazing": 0.2,
+      "beautiful": 0.3
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "a": 0.3,
+      "this": 0.15,
+      "that": 0.15
+    }
+  },
+  {
+    "token": "dinner",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "dinner"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0
+    },
+    "actionsUpon": {
+      "cook": 0.0,
+      "eat": 0.0,
+      "have": 0.0,
+      "make": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.5,
+      "great": 0.5
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "some": 0.25,
+      "this": 0.25
+    }
+  },
+  {
+    "token": "party",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "party"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "celebrate": 0.0,
+      "leave": 0.0,
+      "have": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "at": 0.25,
+      "from": 0.25,
+      "for": 0.25
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "fun": 0.3,
+      "great": 0.2,
+      "fantastic": 0.2,
+      "awesome": 0.15,
+      "amazing": 0.15
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "a": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "breakfast",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "breakfast"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0
+    },
+    "actionsUpon": {
+      "cook": 0.0,
+      "eat": 0.0,
+      "have": 0.0,
+      "make": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.5,
+      "great": 0.5
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "some": 0.25,
+      "this": 0.25
+    }
+  },
+  {
+    "token": "game",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "game"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "play": 0.0,
+      "finish": 0.0,
+      "buy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "fun": 0.3,
+      "great": 0.25,
+      "awesome": 0.2,
+      "fantastic": 0.15,
+      "amazing": 0.1
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "afternoon",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "afternoon"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "on": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.4,
+      "great": 0.3,
+      "fun": 0.3
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "this": 0.3,
+      "that": 0.3
+    }
+  },
+  {
+    "token": "cake",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "cake"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "bake": 0.0,
+      "eat": 0.0,
+      "have": 0.0,
+      "deliver": 0.0,
+      "want": 0.0,
+      "love": 0.0,
+      "make": 0.0,
+      "buy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.2,
+      "nice": 0.25,
+      "great": 0.25,
+      "fantastic": 0.15,
+      "amazing": 0.15
+    },
+    "compatibleDetermiers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "some": 0.2
+    }
+  },
+  {
+    "token": "letter",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "letter"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "read": 0.0,
+      "deliver": 0.0,
+      "write": 0.0,
+      "send": 0.0,
+      "receive": 0.0,
+      "open": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "from": 0.25,
+      "about": 0.25,
+      "for": 0.25
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {},
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "morning",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "morning"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "on": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.4,
+      "nice": 0.3,
+      "great": 0.3
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "this": 0.3,
+      "that": 0.3
+    }
+  },
+  {
+    "token": "gift",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "gift"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "wrap": 0.0,
+      "have": 0.0,
+      "deliver": 0.0,
+      "want": 0.0,
+      "give": 0.0,
+      "receive": 0.0,
+      "buy": 0.0,
+      "open": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.25,
+      "great": 0.2,
+      "beautiful": 0.2,
+      "fantastic": 0.15,
+      "amazing": 0.1,
+      "awesome": 0.1
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "flower",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "flower"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "plant": 0.0,
+      "buy": 0.0,
+      "give": 0.0,
+      "receive": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.5,
+      "nice": 0.3,
+      "great": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "some": 0.2
+    }
+  },
+  {
+    "token": "spring",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "spring"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "celebrate": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.4,
+      "nice": 0.3,
+      "great": 0.3
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "this": 0.3,
+      "that": 0.3
+    }
+  },
+  {
+    "token": "song",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "song"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "sing": 0.0,
+      "listen": 0.0,
+      "love": 0.0,
+      "perform": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.33,
+      "for": 0.33,
+      "with": 0.33
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.25,
+      "nice": 0.2,
+      "great": 0.2,
+      "fantastic": 0.15,
+      "amazing": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "birthday",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "birthday"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "celebrate": 0.0,
+      "have": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "on": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "happy": 0.25,
+      "fun": 0.25,
+      "great": 0.2,
+      "fantastic": 0.15,
+      "awesome": 0.15
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "my": 0.25,
+      "your": 0.25
+    }
+  },
+  {
+    "token": "dog",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "dog"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "walk": 0.0,
+      "sleep": 0.0,
+      "like": 0.0,
+      "love": 0.0,
+      "eat": 0.0,
+      "play": 0.0,
+      "swim": 0.0,
+      "wait": 0.0
+    },
+    "actionsUpon": {
+      "walk": 0.0,
+      "have": 0.0,
+      "want": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {
+      "person": 0.4,
+      "park": 0.3,
+      "home": 0.3
+    },
+    "compatibleAdjectives": {
+      "happy": 0.25,
+      "excited": 0.15,
+      "quick": 0.15,
+      "smart": 0.15,
+      "fun": 0.15,
+      "nice": 0.15
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.3,
+      "my": 0.25,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "restaurant",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "restaurant"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "open": 0.0,
+      "close": 0.0
+    },
+    "actionsUpon": {
+      "leave": 0.0,
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "in": 0.25,
+      "at": 0.25,
+      "from": 0.25
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "great": 0.3,
+      "fantastic": 0.2,
+      "busy": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "park",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "park"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "open": 0.0,
+      "close": 0.0
+    },
+    "actionsUpon": {
+      "walk": 0.0,
+      "visit": 0.0,
+      "go": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "in": 0.25,
+      "at": 0.25,
+      "from": 0.25
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.3,
+      "nice": 0.25,
+      "great": 0.2,
+      "fun": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "grandmother",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "grandmother"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "bake": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "to": 0.5,
+      "from": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "happy": 0.2,
+      "great": 0.2,
+      "smart": 0.15,
+      "tired": 0.15
+    },
+    "compatibleDeterminers": {
+      "my": 0.35,
+      "your": 0.25,
+      "his": 0.2,
+      "her": 0.2,
+      "their": 0.1,
+      "the": 0.1
+    }
+  },
+  {
+    "token": "grandfather",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "grandfather"
+    },
+    "countability": "COUNTABLE",
+    "gender": "MASCULINE",
+    "actions": {
+      "work": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "to": 0.5,
+      "from": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "happy": 0.2,
+      "great": 0.2,
+      "smart": 0.15,
+      "tired": 0.15
+    },
+    "compatibleDeterminers": {
+      "my": 0.35,
+      "your": 0.25,
+      "the": 0.2,
+      "his": 0.1,
+      "her": 0.1
+    }
+  },
+  {
+    "token": "home",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "home"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "give": 0.0
+    },
+    "actionsUpon": {
+      "go": 0.0,
+      "leave": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "in": 0.25,
+      "at": 0.25,
+      "from": 0.25
+    },
+    "actionUponObjects": {
+      "warmth": 1.0
+    },
+    "compatibleAdjectives": {
+      "beautiful": 0.3,
+      "nice": 0.25,
+      "great": 0.25,
+      "awesome": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "my": 0.25,
+      "your": 0.2,
+      "a": 0.25
+    }
+  },
+  {
+    "token": "school",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "school"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "open": 0.0,
+      "close": 0.0,
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "leave": 0.0,
+      "finish": 0.0,
+      "love": 0.0,
+      "go": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.25,
+      "in": 0.25,
+      "at": 0.25,
+      "from": 0.25
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.4,
+      "nice": 0.3,
+      "busy": 0.3
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "a": 0.25,
+      "this": 0.25,
+      "my": 0.2
+    }
+  },
+  {
+    "token": "company",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "company"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "expand": 0.5,
+      "deliver": 0.5
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "leave": 0.0,
+      "go": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.2,
+      "in": 0.2,
+      "at": 0.2,
+      "from": 0.2,
+      "for": 0.2
+    },
+    "actionUponObjects": {
+        "service": 0.0,
+        "business": 0.0,
+        "project": 0.0
+    },
+    "compatibleAdjectives": {
+      "great": 0.4,
+      "busy": 0.3,
+      "nice": 0.3
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "my": 0.2
+    }
+  },
+  {
+    "token": "student",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "student"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "study": 0.0,
+      "graduate": 0.0,
+      "practice": 0.0,
+      "learn": 0.0,
+      "read": 0.0
+    },
+    "actionsUpon": {
+      "teach": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.33
+    },
+    "actionUponObjects": {
+      "homework": 0.5,
+      "project": 0.5
+    },
+    "compatibleAdjectives": {
+      "smart": 0.25,
+      "tired": 0.2,
+      "busy": 0.2,
+      "excited": 0.15,
+      "happy": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "warmth",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "warmth"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {},
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {},
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "great": 0.25,
+      "beautiful": 0.25,
+      "amazing": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "this": 0.25,
+      "that": 0.2,
+      "some": 0.2
+    }
+  },
+  {
+    "token": "grandma",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "grandma"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "bake": 0.0,
+      "cook": 0.0,
+      "visit": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "help": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "cake": 0.2,
+      "dinner": 0.2,
+      "breakfast": 0.2,
+      "food": 0.2,
+      "gift": 0.2
+    },
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "happy": 0.25,
+      "great": 0.25,
+      "smart": 0.2
+    },
+    "compatibleDeterminers": {
+      "my": 0.4,
+      "your": 0.3,
+      "the": 0.15,
+      "his": 0.075,
+      "her": 0.075
+    }
+  },
+  {
+    "token": "granny",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "granny"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "bake": 0.0,
+      "cook": 0.0,
+      "visit": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "help": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "cake": 0.2,
+      "dinner": 0.2,
+      "breakfast": 0.2,
+      "food": 0.2,
+      "gift": 0.2
+    },
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "happy": 0.25,
+      "great": 0.25,
+      "smart": 0.2
+    },
+    "compatibleDeterminers": {
+      "my": 0.4,
+      "your": 0.3,
+      "the": 0.15,
+      "his": 0.075,
+      "her": 0.075
+    }
+  },
+  {
+    "token": "grandpa",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "grandpa"
+    },
+    "countability": "COUNTABLE",
+    "gender": "MASCULINE",
+    "actions": {
+      "work": 0.0,
+      "visit": 0.0,
+      "help": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "help": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "project": 0.3,
+      "work": 0.3,
+      "gift": 0.2,
+      "story": 0.2
+    },
+    "compatibleAdjectives": {
+      "nice": 0.3,
+      "happy": 0.25,
+      "great": 0.25,
+      "smart": 0.2
+    },
+    "compatibleDeterminers": {
+      "my": 0.4,
+      "your": 0.3,
+      "the": 0.15,
+      "his": 0.075,
+      "her": 0.075
+    }
+  },
+  {
+    "token": "time",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "time"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "pass": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "have": 0.0,
+      "waste": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.3,
+      "nice": 0.25,
+      "difficult": 0.25,
+      "hard": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "this": 0.25,
+      "some": 0.25,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "year",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "year"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0,
+      "pass": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "celebrate": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.3,
+      "busy": 0.25,
+      "nice": 0.25,
+      "happy": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "a": 0.25,
+      "this": 0.25,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "way",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "way"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "find": 0.0,
+      "show": 0.0,
+      "know": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.33,
+      "in": 0.33,
+      "of": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.3,
+      "nice": 0.25,
+      "easy": 0.25,
+      "difficult": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "man",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "man"
+    },
+    "countability": "COUNTABLE",
+    "gender": "MASCULINE",
+    "actions": {
+      "work": 0.0,
+      "walk": 0.0,
+      "help": 0.0,
+      "visit": 0.0,
+      "read": 0.0,
+      "eat": 0.0,
+      "go": 0.0
+    },
+    "actionsUpon": {
+      "help": 0.0,
+      "meet": 0.0,
+      "visit": 0.0,
+      "teach": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "work": 0.2,
+      "project": 0.2,
+      "car": 0.15,
+      "book": 0.15,
+      "computer": 0.15,
+      "door": 0.15
+    },
+    "compatibleAdjectives": {
+      "nice": 0.2,
+      "tall": 0.2,
+      "smart": 0.2,
+      "busy": 0.2,
+      "happy": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "woman",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "woman"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "work": 0.0,
+      "walk": 0.0,
+      "help": 0.0,
+      "visit": 0.0,
+      "read": 0.0,
+      "eat": 0.0,
+      "go": 0.0
+    },
+    "actionsUpon": {
+      "help": 0.0,
+      "meet": 0.0,
+      "visit": 0.0,
+      "teach": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "work": 0.2,
+      "project": 0.2,
+      "book": 0.15,
+      "computer": 0.15,
+      "phone": 0.15,
+      "door": 0.15
+    },
+    "compatibleAdjectives": {
+      "nice": 0.2,
+      "smart": 0.2,
+      "busy": 0.2,
+      "happy": 0.2,
+      "tall": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "child",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "child"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "play": 0.0,
+      "laugh": 0.0,
+      "read": 0.0,
+      "learn": 0.0,
+      "eat": 0.0,
+      "sleep": 0.0
+    },
+    "actionsUpon": {
+      "teach": 0.0,
+      "help": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "game": 0.2,
+      "book": 0.2,
+      "toy": 0.2,
+      "homework": 0.2,
+      "ice-cream": 0.2
+    },
+    "compatibleAdjectives": {
+      "happy": 0.25,
+      "smart": 0.2,
+      "nice": 0.2,
+      "excited": 0.2,
+      "young": 0.15
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "world",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "world"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "change": 0.0
+    },
+    "actionsUpon": {
+      "explore": 0.0,
+      "change": 0.0,
+      "see": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "around": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "beautiful": 0.25,
+      "amazing": 0.2,
+      "fantastic": 0.15,
+      "busy": 0.15
+    },
+    "compatibleDeterminers": {
+      "the": 0.5,
+      "this": 0.25,
+      "that": 0.25
+    }
+  },
+  {
+    "token": "life",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "life"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0,
+      "change": 0.0
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "live": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "happy": 0.25,
+      "busy": 0.2,
+      "beautiful": 0.15,
+      "difficult": 0.15
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "a": 0.3,
+      "this": 0.15,
+      "my": 0.15
+    }
+  },
+  {
+    "token": "hand",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "hand"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "hold": 0.0,
+      "raise": 0.0,
+      "wash": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "strong": 0.3,
+      "clean": 0.25,
+      "steady": 0.25,
+      "gentle": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "my": 0.25,
+      "your": 0.25
+    }
+  },
+  {
+    "token": "part",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "part"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "play": 0.0,
+      "understand": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "important": 0.3,
+      "great": 0.25,
+      "difficult": 0.25,
+      "easy": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "place",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "place"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "visit": 0.0,
+      "find": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.33,
+      "at": 0.33,
+      "to": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "beautiful": 0.25,
+      "nice": 0.25,
+      "great": 0.25,
+      "quiet": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "case",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "case"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "study": 0.0,
+      "investigate": 0.0,
+      "solve": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "difficult": 0.3,
+      "interesting": 0.3,
+      "important": 0.2,
+      "serious": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "work",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "work"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0
+    },
+    "actionsUpon": {
+      "do": 0.0,
+      "finish": 0.0,
+      "complete": 0.0,
+      "start": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "at": 0.33,
+      "for": 0.33,
+      "with": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "hard": 0.25,
+      "great": 0.25,
+      "difficult": 0.25,
+      "important": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "this": 0.25,
+      "my": 0.2,
+      "some": 0.2
+    }
+  },
+  {
+    "token": "number",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "number"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "call": 0.0,
+      "write": 0.0,
+      "remember": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "exact": 0.25,
+      "correct": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "point",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "point"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "make": 0.0,
+      "understand": 0.0,
+      "see": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 0.5,
+      "at": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "important": 0.3,
+      "interesting": 0.25,
+      "great": 0.25,
+      "valid": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "government",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "government"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "work": 0.0,
+      "help": 0.0,
+      "change": 0.0
+    },
+    "actionsUpon": {
+      "support": 0.0,
+      "criticize": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 0.5,
+      "by": 0.5
+    },
+    "actionUponObjects": {
+      "policy": 0.3,
+      "program": 0.3,
+      "service": 0.2,
+      "project": 0.2
+    },
+    "compatibleAdjectives": {
+      "strong": 0.3,
+      "weak": 0.25,
+      "effective": 0.25,
+      "new": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.5,
+      "a": 0.25,
+      "this": 0.125,
+      "that": 0.125
+    }
+  },
+  {
+    "token": "fact",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "fact"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "know": 0.0,
+      "understand": 0.0,
+      "learn": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "important": 0.3,
+      "interesting": 0.3,
+      "simple": 0.2,
+      "clear": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "group",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "group"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "work": 0.0,
+      "meet": 0.0,
+      "gather": 0.0
+    },
+    "actionsUpon": {
+      "join": 0.0,
+      "help": 0.0,
+      "organize": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {
+      "project": 0.3,
+      "work": 0.3,
+      "activity": 0.2,
+      "discussion": 0.2
+    },
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "diverse": 0.25,
+      "organized": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "problem",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "problem"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "solve": 0.0,
+      "fix": 0.0,
+      "understand": 0.0,
+      "have": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "difficult": 0.25,
+      "serious": 0.25,
+      "complex": 0.25,
+      "simple": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "service",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "service"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "provide": 0.0,
+      "use": 0.0,
+      "need": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.33,
+      "for": 0.33,
+      "of": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "excellent": 0.25,
+      "poor": 0.25,
+      "reliable": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.35,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "room",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "room"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "enter": 0.0,
+      "leave": 0.0,
+      "clean": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "to": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "clean": 0.25,
+      "quiet": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "my": 0.2
+    }
+  },
+  {
+    "token": "water",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "water"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "drink": 0.0,
+      "pour": 0.0,
+      "boil": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "clean": 0.25,
+      "cold": 0.25,
+      "hot": 0.25,
+      "fresh": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "some": 0.3,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "money",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "money"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "spend": 0.0,
+      "save": 0.0,
+      "have": 0.0,
+      "need": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "for": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "much": 0.3,
+      "little": 0.2,
+      "extra": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "some": 0.3,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "area",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "area"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "explore": 0.0,
+      "visit": 0.0,
+      "study": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "specific": 0.25,
+      "interesting": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "state",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "state"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "visit": 0.0,
+      "govern": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 0.5,
+      "in": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "powerful": 0.25,
+      "diverse": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.4,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "city",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "city"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "visit": 0.0,
+      "explore": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "to": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "beautiful": 0.25,
+      "busy": 0.25,
+      "interesting": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "country",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "country"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "visit": 0.0,
+      "explore": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "to": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "beautiful": 0.25,
+      "developed": 0.25,
+      "diverse": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "power",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "power"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "have": 0.0,
+      "use": 0.0,
+      "wield": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 0.5,
+      "over": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.3,
+      "absolute": 0.25,
+      "limited": 0.25,
+      "strong": 0.2
+    },
+    "compatibleDeterminers": {
+      "the": 0.4,
+      "some": 0.25,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "question",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "question"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "ask": 0.0,
+      "answer": 0.0,
+      "understand": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "difficult": 0.25,
+      "easy": 0.25,
+      "important": 0.25,
+      "interesting": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "night",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "night"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0,
+      "fall": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0,
+      "enjoy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.33,
+      "at": 0.33,
+      "during": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "dark": 0.25,
+      "quiet": 0.25,
+      "beautiful": 0.25,
+      "long": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "a": 0.25,
+      "this": 0.225,
+      "that": 0.225
+    }
+  },
+  {
+    "token": "mother",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "mother"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "cook": 0.0,
+      "work": 0.0,
+      "help": 0.0,
+      "teach": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "help": 0.0,
+      "love": 0.0,
+      "call": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "dinner": 0.2,
+      "breakfast": 0.2,
+      "food": 0.2,
+      "child": 0.2,
+      "family": 0.2
+    },
+    "compatibleAdjectives": {
+      "loving": 0.25,
+      "caring": 0.25,
+      "busy": 0.25,
+      "wonderful": 0.25
+    },
+    "compatibleDeterminers": {
+      "my": 0.35,
+      "your": 0.25,
+      "the": 0.2,
+      "his": 0.1,
+      "her": 0.1
+    }
+  },
+  {
+    "token": "father",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "father"
+    },
+    "countability": "COUNTABLE",
+    "gender": "MASCULINE",
+    "actions": {
+      "work": 0.0,
+      "help": 0.0,
+      "teach": 0.0,
+      "play": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "help": 0.0,
+      "love": 0.0,
+      "call": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "car": 0.2,
+      "work": 0.2,
+      "project": 0.2,
+      "child": 0.2,
+      "family": 0.2
+    },
+    "compatibleAdjectives": {
+      "loving": 0.25,
+      "caring": 0.25,
+      "busy": 0.25,
+      "wonderful": 0.25
+    },
+    "compatibleDeterminers": {
+      "my": 0.35,
+      "your": 0.25,
+      "the": 0.2,
+      "his": 0.1,
+      "her": 0.1
+    }
+  },
+  {
+    "token": "friend",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "friend"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "help": 0.0,
+      "visit": 0.0,
+      "call": 0.0,
+      "laugh": 0.0
+    },
+    "actionsUpon": {
+      "visit": 0.0,
+      "help": 0.0,
+      "meet": 0.0,
+      "call": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {
+      "game": 0.2,
+      "party": 0.2,
+      "dinner": 0.2,
+      "movie": 0.2,
+      "activity": 0.2
+    },
+    "compatibleAdjectives": {
+      "close": 0.25,
+      "best": 0.25,
+      "good": 0.25,
+      "old": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "my": 0.25,
+      "the": 0.2,
+      "your": 0.15,
+      "this": 0.1
+    }
+  },
+  {
+    "token": "house",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "house"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "build": 0.0,
+      "buy": 0.0,
+      "clean": 0.0,
+      "enter": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.33,
+      "at": 0.33,
+      "to": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "beautiful": 0.25,
+      "small": 0.25,
+      "old": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "office",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "office"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "open": 0.0,
+      "close": 0.0
+    },
+    "actionsUpon": {
+      "go": 0.0,
+      "leave": 0.0,
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.33,
+      "at": 0.33,
+      "to": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "busy": 0.25,
+      "quiet": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.3,
+      "my": 0.25,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "door",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "door"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "open": 0.0,
+      "close": 0.0,
+      "knock": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "to": 0.33,
+      "at": 0.33,
+      "through": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "heavy": 0.25,
+      "wooden": 0.25,
+      "locked": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "car",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "car"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "drive": 0.0,
+      "buy": 0.0,
+      "wash": 0.0,
+      "park": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.33,
+      "by": 0.33,
+      "with": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "fast": 0.25,
+      "new": 0.25,
+      "old": 0.25,
+      "expensive": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "street",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "street"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "walk": 0.0,
+      "cross": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "in": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "busy": 0.25,
+      "quiet": 0.25,
+      "long": 0.25,
+      "narrow": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "information",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "information"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "find": 0.0,
+      "get": 0.0,
+      "provide": 0.0,
+      "need": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.5,
+      "on": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "useful": 0.25,
+      "important": 0.25,
+      "relevant": 0.25,
+      "accurate": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "some": 0.3,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "idea",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "idea"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "have": 0.0,
+      "share": 0.0,
+      "develop": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "great": 0.25,
+      "brilliant": 0.25,
+      "interesting": 0.25,
+      "creative": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "an": 0.2
+    }
+  },
+  {
+    "token": "teacher",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "teacher"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "teach": 0.0,
+      "help": 0.0,
+      "explain": 0.0,
+      "work": 0.0
+    },
+    "actionsUpon": {
+      "help": 0.0,
+      "meet": 0.0,
+      "visit": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "student": 0.3,
+      "lesson": 0.2,
+      "homework": 0.2,
+      "book": 0.15,
+      "test": 0.15
+    },
+    "compatibleAdjectives": {
+      "good": 0.25,
+      "experienced": 0.25,
+      "helpful": 0.25,
+      "strict": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "table",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "table"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "sit": 0.0,
+      "clean": 0.0,
+      "set": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.33,
+      "at": 0.33,
+      "under": 0.34
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "large": 0.25,
+      "small": 0.25,
+      "wooden": 0.25,
+      "round": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "chair",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "chair"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "sit": 0.0,
+      "move": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "in": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "comfortable": 0.25,
+      "wooden": 0.25,
+      "soft": 0.25,
+      "old": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "computer",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "computer"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "use": 0.0,
+      "turn": 0.0,
+      "buy": 0.0,
+      "fix": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "fast": 0.25,
+      "new": 0.25,
+      "old": 0.25,
+      "powerful": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "phone",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "phone"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "ring": 0.0
+    },
+    "actionsUpon": {
+      "use": 0.0,
+      "answer": 0.0,
+      "call": 0.0,
+      "buy": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "new": 0.25,
+      "smart": 0.25,
+      "mobile": 0.25,
+      "expensive": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "food",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "food"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "eat": 0.0,
+      "cook": 0.0,
+      "buy": 0.0,
+      "serve": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "delicious": 0.25,
+      "healthy": 0.25,
+      "fresh": 0.25,
+      "good": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "some": 0.3,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "coffee",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "coffee"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "drink": 0.0,
+      "make": 0.0,
+      "have": 0.0,
+      "order": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "hot": 0.25,
+      "strong": 0.25,
+      "fresh": 0.25,
+      "good": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "some": 0.3,
+      "a": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "tea",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "tea"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "drink": 0.0,
+      "make": 0.0,
+      "have": 0.0,
+      "order": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "hot": 0.25,
+      "green": 0.25,
+      "fresh": 0.25,
+      "good": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.3,
+      "some": 0.3,
+      "a": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "name",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "name"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "know": 0.0,
+      "remember": 0.0,
+      "forget": 0.0,
+      "say": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "of": 1.0
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "common": 0.25,
+      "unusual": 0.25,
+      "beautiful": 0.25,
+      "unique": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "your": 0.2
+    }
+  },
+  {
+    "token": "story",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "story"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "tell": 0.0,
+      "read": 0.0,
+      "write": 0.0,
+      "hear": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "about": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "interesting": 0.25,
+      "long": 0.25,
+      "short": 0.25,
+      "true": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "paper",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "paper"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "write": 0.0,
+      "read": 0.0,
+      "fold": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "white": 0.25,
+      "blank": 0.25,
+      "clean": 0.25,
+      "thick": 0.25
+    },
+    "compatibleDeterminers": {
+      "the": 0.35,
+      "some": 0.3,
+      "this": 0.175,
+      "that": 0.175
+    }
+  },
+  {
+    "token": "head",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "head"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "turn": 0.0,
+      "shake": 0.0,
+      "nod": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "big": 0.25,
+      "small": 0.25,
+      "round": 0.25,
+      "heavy": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "my": 0.25,
+      "your": 0.25
+    }
+  },
+  {
+    "token": "eye",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "eye"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "open": 0.0,
+      "close": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "with": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "blue": 0.25,
+      "bright": 0.25,
+      "beautiful": 0.25,
+      "tired": 0.25
+    },
+    "compatibleDeterminers": {
+      "an": 0.25,
+      "the": 0.25,
+      "my": 0.25,
+      "your": 0.25
+    }
+  },
+  {
+    "token": "face",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "face"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "wash": 0.0,
+      "see": 0.0,
+      "recognize": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "on": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "happy": 0.25,
+      "sad": 0.25,
+      "beautiful": 0.25,
+      "familiar": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.25,
+      "my": 0.25,
+      "your": 0.25
+    }
+  },
+  {
+    "token": "month",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "month"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "begin": 0.0,
+      "end": 0.0,
+      "pass": 0.0
+    },
+    "actionsUpon": {
+      "spend": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "busy": 0.25,
+      "long": 0.25,
+      "difficult": 0.25,
+      "great": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.25,
+      "the": 0.3,
+      "this": 0.225,
+      "that": 0.225
+    }
+  },
+  {
+    "token": "minute",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "minute"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "pass": 0.0
+    },
+    "actionsUpon": {
+      "wait": 0.0,
+      "spend": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "quick": 0.3,
+      "few": 0.3,
+      "long": 0.2,
+      "short": 0.2
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.25,
+      "one": 0.25,
+      "every": 0.2
+    }
+  },
+  {
+    "token": "job",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "job"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "do": 0.0,
+      "have": 0.0,
+      "find": 0.0,
+      "finish": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "at": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "good": 0.25,
+      "difficult": 0.25,
+      "great": 0.25,
+      "important": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "cat",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "cat"
+    },
+    "countability": "COUNTABLE",
+    "gender": "BOTH",
+    "actions": {
+      "sleep": 0.0,
+      "eat": 0.0,
+      "play": 0.0,
+      "walk": 0.0,
+      "purr": 0.0
+    },
+    "actionsUpon": {
+      "pet": 0.0,
+      "feed": 0.0,
+      "love": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "mouse": 0.3,
+      "toy": 0.3,
+      "food": 0.2,
+      "bird": 0.2
+    },
+    "compatibleAdjectives": {
+      "cute": 0.25,
+      "playful": 0.25,
+      "lazy": 0.25,
+      "friendly": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "my": 0.2,
+      "this": 0.2
+    }
+  },
+  {
+    "token": "boy",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "boy"
+    },
+    "countability": "COUNTABLE",
+    "gender": "MASCULINE",
+    "actions": {
+      "play": 0.0,
+      "run": 0.0,
+      "learn": 0.0,
+      "read": 0.0,
+      "help": 0.0
+    },
+    "actionsUpon": {
+      "teach": 0.0,
+      "help": 0.0,
+      "meet": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0,
+      "child": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "game": 0.2,
+      "toy": 0.2,
+      "homework": 0.2,
+      "sport": 0.2,
+      "ball": 0.2
+    },
+    "compatibleAdjectives": {
+      "young": 0.25,
+      "smart": 0.25,
+      "active": 0.25,
+      "happy": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "girl",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "girl"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "play": 0.0,
+      "read": 0.0,
+      "learn": 0.0,
+      "sing": 0.0,
+      "help": 0.0
+    },
+    "actionsUpon": {
+      "teach": 0.0,
+      "help": 0.0,
+      "meet": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0,
+      "child": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "game": 0.2,
+      "book": 0.2,
+      "homework": 0.2,
+      "toy": 0.2,
+      "doll": 0.2
+    },
+    "compatibleAdjectives": {
+      "young": 0.25,
+      "smart": 0.25,
+      "creative": 0.25,
+      "happy": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "brother",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "brother"
+    },
+    "countability": "COUNTABLE",
+    "gender": "MASCULINE",
+    "actions": {
+      "help": 0.0,
+      "play": 0.0,
+      "work": 0.0
+    },
+    "actionsUpon": {
+      "help": 0.0,
+      "visit": 0.0,
+      "call": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "game": 0.2,
+      "project": 0.2,
+      "homework": 0.2,
+      "sport": 0.2,
+      "work": 0.2
+    },
+    "compatibleAdjectives": {
+      "helpful": 0.25,
+      "kind": 0.25
+    },
+    "compatibleDeterminers": {
+      "my": 0.35,
+      "your": 0.25,
+      "the": 0.2,
+      "his": 0.1,
+      "her": 0.1
+    }
+  },
+  {
+    "token": "sister",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "sister"
+    },
+    "countability": "COUNTABLE",
+    "gender": "FEMININE",
+    "actions": {
+      "help": 0.0,
+      "sing": 0.0,
+      "work": 0.0,
+      "study": 0.0
+    },
+    "actionsUpon": {
+      "help": 0.0,
+      "visit": 0.0,
+      "call": 0.0
+    },
+    "parents": {
+      "object": 0.0,
+      "person": 1.0
+    },
+    "relations": {
+      "with": 0.5,
+      "for": 0.5
+    },
+    "actionUponObjects": {
+      "homework": 0.2,
+      "project": 0.2,
+      "book": 0.2,
+      "music": 0.2,
+      "art": 0.2
+    },
+    "compatibleAdjectives": {
+      "helpful": 0.25,
+      "kind": 0.25
+    },
+    "compatibleDeterminers": {
+      "my": 0.35,
+      "your": 0.25,
+      "the": 0.2,
+      "his": 0.1,
+      "her": 0.1
+    }
+  },
+  {
+    "token": "word",
+    "grammarToken": {
+      "type": "NOUN",
+      "value": "word"
+    },
+    "countability": "COUNTABLE",
+    "gender": "NEUTER",
+    "actions": {},
+    "actionsUpon": {
+      "say": 0.0,
+      "write": 0.0,
+      "read": 0.0,
+      "learn": 0.0
+    },
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {
+      "in": 0.5,
+      "of": 0.5
+    },
+    "actionUponObjects": {},
+    "compatibleAdjectives": {
+      "new": 0.25,
+      "difficult": 0.25,
+      "simple": 0.25,
+      "important": 0.25
+    },
+    "compatibleDeterminers": {
+      "a": 0.3,
+      "the": 0.3,
+      "this": 0.2,
+      "that": 0.2
+    }
+  },
+  {
+    "token": "Paris",
+    "grammarToken": {
+      "type": "PROPER_NOUN",
+      "value": "Paris"
+    },
+    "countability": "UNCOUNTABLE",
+    "gender": "NEUTER",
+    "actions": {
+      "sleep": 0.0
+    },
+    "actionsUpon": {},
+    "parents": {
+      "object": 0.0
+    },
+    "relations": {},
+    "actionUponObjects": {},
+    "compatibleAdjectives": {},
+    "compatibleDeterminers": {}
+  }
+]

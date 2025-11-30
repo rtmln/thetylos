@@ -1,0 +1,296 @@
+[
+  {
+    "token": "my",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "I"
+    }
+  },
+  {
+    "token": "our",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "we"
+    }
+  },
+  {
+    "token": "your",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "you"
+    }
+  },
+  {
+    "token": "his",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "he"
+    }
+  },
+  {
+    "token": "her",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "she"
+    }
+  },
+  {
+    "token": "its",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "it"
+    }
+  },
+  {
+    "token": "their",
+    "grammarToken": {
+      "type": "PRONOUN",
+      "value": "they"
+    }
+  },
+  {
+    "token": "the",
+    "grammarToken": {
+      "type": "ARTICLE",
+      "value": "the"
+    }
+  },
+  {
+    "token": "a",
+    "grammarToken": {
+      "type": "ARTICLE",
+      "value": "a"
+    }
+  },
+  {
+    "token": "an",
+    "grammarToken": {
+      "type": "ARTICLE",
+      "value": "an"
+    }
+  },
+  {
+    "token": "this",
+    "grammarToken": {
+      "type": "DEMONSTRATIVE",
+      "value": "this"
+    }
+  },
+  {
+    "token": "that",
+    "grammarToken": {
+      "type": "DEMONSTRATIVE",
+      "value": "that"
+    }
+  },
+  {
+    "token": "one",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "one"
+    }
+  },
+  {
+    "token": "two",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "two"
+    }
+  },
+  {
+    "token": "three",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "three"
+    }
+  },
+  {
+    "token": "four",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "four"
+    }
+  },
+  {
+    "token": "five",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "five"
+    }
+  },
+  {
+    "token": "six",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "six"
+    }
+  },
+  {
+    "token": "seven",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "seven"
+    }
+  },
+  {
+    "token": "eight",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "eight"
+    }
+  },
+  {
+    "token": "nine",
+    "grammarToken": {
+      "type": "NUMBER",
+      "value": "nine"
+    }
+  },
+  {
+    "token": "all",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "all"
+    }
+  },
+  {
+    "token": "some",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "some"
+    }
+  },
+  {
+    "token": "any",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "any"
+    }
+  },
+  {
+    "token": "no",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "no"
+    }
+  },
+  {
+    "token": "a lot of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "a lot of"
+    }
+  },
+  {
+    "token": "plenty of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "plenty of"
+    }
+  },
+  {
+    "token": "less",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "less"
+    }
+  },
+  {
+    "token": "lots of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "lots of"
+    }
+  },
+  {
+    "token": "many",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "many"
+    }
+  },
+  {
+    "token": "a few",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "a few"
+    }
+  },
+  {
+    "token": "several",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "several"
+    }
+  },
+  {
+    "token": "a number of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "a number of"
+    }
+  },
+  {
+    "token": "fewer",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "fewer"
+    }
+  },
+  {
+    "token": "few",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "few"
+    }
+  },
+  {
+    "token": "a couple of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "a couple of"
+    }
+  },
+  {
+    "token": "much",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "much"
+    }
+  },
+  {
+    "token": "a little",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "a little"
+    }
+  },
+  {
+    "token": "a bit of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "a bit of"
+    }
+  },
+  {
+    "token": "an amount of",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "an amount of"
+    }
+  },
+  {
+    "token": "little",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "little"
+    }
+  },
+  {
+    "token": "every",
+    "grammarToken": {
+      "type": "QUANTIFIER",
+      "value": "every"
+    }
+  }
+]

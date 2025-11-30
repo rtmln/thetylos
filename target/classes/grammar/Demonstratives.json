@@ -1,0 +1,12 @@
+[
+  {
+    "token": "this",
+    "singular": "this",
+    "plural": "these"
+  },
+  {
+    "token": "that",
+    "singular": "that",
+    "plural": "those"
+  }
+]

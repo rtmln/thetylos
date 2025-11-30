@@ -1,0 +1,1115 @@
+[
+  {
+    "token": "exist",
+    "infinitive": "exist",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "represent",
+    "infinitive": "represent",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "like",
+    "infinitive": "like",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "love",
+    "infinitive": "love",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "enjoy",
+    "infinitive": "enjoy",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "play",
+    "infinitive": "play",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "work",
+    "infinitive": "work",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "dance",
+    "infinitive": "dance",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "finish",
+    "infinitive": "finish",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "visit",
+    "infinitive": "visit",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "complete",
+    "infinitive": "complete",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "study",
+    "infinitive": "study",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "travel",
+    "infinitive": "travel",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "help",
+    "infinitive": "help",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "celebrate",
+    "infinitive": "celebrate",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "arrive",
+    "infinitive": "arrive",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "graduate",
+    "infinitive": "graduate",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "walk",
+    "infinitive": "walk",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "cook",
+    "infinitive": "cook",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "wait",
+    "infinitive": "wait",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "practice",
+    "infinitive": "practice",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "bake",
+    "infinitive": "bake",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "deliver",
+    "infinitive": "deliver",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "wrap",
+    "infinitive": "wrap",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "plant",
+    "infinitive": "plant",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "perform",
+    "infinitive": "perform",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "want",
+    "infinitive": "want",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "learn",
+    "infinitive": "learn",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "laugh",
+    "infinitive": "laugh",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "listen",
+    "infinitive": "listen",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "depend",
+    "infinitive": "depend",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "look",
+    "infinitive": "look",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "end",
+    "infinitive": "end",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "pass",
+    "infinitive": "pass",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "receive",
+    "infinitive": "receive",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "open",
+    "infinitive": "open",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "close",
+    "infinitive": "close",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "call",
+    "infinitive": "call",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "use",
+    "infinitive": "use",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "start",
+    "infinitive": "start",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "turn",
+    "infinitive": "turn",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "ask",
+    "infinitive": "ask",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "need",
+    "infinitive": "need",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "try",
+    "infinitive": "try",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "change",
+    "infinitive": "change",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "move",
+    "infinitive": "move",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "live",
+    "infinitive": "live",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "believe",
+    "infinitive": "believe",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "talk",
+    "infinitive": "talk",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "appear",
+    "infinitive": "appear",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "continue",
+    "infinitive": "continue",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "create",
+    "infinitive": "create",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "offer",
+    "infinitive": "offer",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "consider",
+    "infinitive": "consider",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "happen",
+    "infinitive": "happen",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "remember",
+    "infinitive": "remember",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "follow",
+    "infinitive": "follow",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "stop",
+    "infinitive": "stop",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "read",
+    "infinitive": "read",
+    "thirdPersonSingular": "reads",
+    "pastSimple": "read",
+    "pastParticiple": "read",
+    "presentParticiple": "reading",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "sleep",
+    "infinitive": "sleep",
+    "thirdPersonSingular": "sleeps",
+    "pastSimple": "slept",
+    "pastParticiple": "slept",
+    "presentParticiple": "sleeping",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "go",
+    "infinitive": "go",
+    "thirdPersonSingular": "goes",
+    "pastSimple": "went",
+    "pastParticiple": "gone",
+    "presentParticiple": "going",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "leave",
+    "infinitive": "leave",
+    "thirdPersonSingular": "leaves",
+    "pastSimple": "left",
+    "pastParticiple": "left",
+    "presentParticiple": "leaving",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "eat",
+    "infinitive": "eat",
+    "thirdPersonSingular": "eats",
+    "pastSimple": "ate",
+    "pastParticiple": "eaten",
+    "presentParticiple": "eating",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "sing",
+    "infinitive": "sing",
+    "thirdPersonSingular": "sings",
+    "pastSimple": "sang",
+    "pastParticiple": "sung",
+    "presentParticiple": "singing",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "swim",
+    "infinitive": "swim",
+    "thirdPersonSingular": "swims",
+    "pastSimple": "swam",
+    "pastParticiple": "swum",
+    "presentParticiple": "swimming",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "have",
+    "infinitive": "have",
+    "thirdPersonSingular": "has",
+    "pastSimple": "had",
+    "pastParticiple": "had",
+    "presentParticiple": "having",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "do",
+    "infinitive": "do",
+    "thirdPersonSingular": "does",
+    "pastSimple": "did",
+    "pastParticiple": "done",
+    "presentParticiple": "doing",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "teach",
+    "infinitive": "teach",
+    "thirdPersonSingular": "teaches",
+    "pastSimple": "taught",
+    "pastParticiple": "taught",
+    "presentParticiple": "teaching",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "begin",
+    "infinitive": "begin",
+    "thirdPersonSingular": "begins",
+    "pastSimple": "began",
+    "pastParticiple": "begun",
+    "presentParticiple": "beginning",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "spend",
+    "infinitive": "spend",
+    "thirdPersonSingular": "spends",
+    "pastSimple": "spent",
+    "pastParticiple": "spent",
+    "presentParticiple": "spending",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "give",
+    "infinitive": "give",
+    "thirdPersonSingular": "gives",
+    "pastSimple": "gave",
+    "pastParticiple": "given",
+    "presentParticiple": "giving",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "take",
+    "infinitive": "take",
+    "thirdPersonSingular": "takes",
+    "pastSimple": "took",
+    "pastParticiple": "taken",
+    "presentParticiple": "taking",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "make",
+    "infinitive": "make",
+    "thirdPersonSingular": "makes",
+    "pastSimple": "made",
+    "pastParticiple": "made",
+    "presentParticiple": "making",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "write",
+    "infinitive": "write",
+    "thirdPersonSingular": "writes",
+    "pastSimple": "wrote",
+    "pastParticiple": "written",
+    "presentParticiple": "writing",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "send",
+    "infinitive": "send",
+    "thirdPersonSingular": "sends",
+    "pastSimple": "sent",
+    "pastParticiple": "sent",
+    "presentParticiple": "sending",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "get",
+    "infinitive": "get",
+    "thirdPersonSingular": "gets",
+    "pastSimple": "got",
+    "pastParticiple": "gotten",
+    "presentParticiple": "getting",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "buy",
+    "infinitive": "buy",
+    "thirdPersonSingular": "buys",
+    "pastSimple": "bought",
+    "pastParticiple": "bought",
+    "presentParticiple": "buying",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "find",
+    "infinitive": "find",
+    "thirdPersonSingular": "finds",
+    "pastSimple": "found",
+    "pastParticiple": "found",
+    "presentParticiple": "finding",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "think",
+    "infinitive": "think",
+    "thirdPersonSingular": "thinks",
+    "pastSimple": "thought",
+    "pastParticiple": "thought",
+    "presentParticiple": "thinking",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "come",
+    "infinitive": "come",
+    "thirdPersonSingular": "comes",
+    "pastSimple": "came",
+    "pastParticiple": "come",
+    "presentParticiple": "coming",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "see",
+    "infinitive": "see",
+    "thirdPersonSingular": "sees",
+    "pastSimple": "saw",
+    "pastParticiple": "seen",
+    "presentParticiple": "seeing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "know",
+    "infinitive": "know",
+    "thirdPersonSingular": "knows",
+    "pastSimple": "knew",
+    "pastParticiple": "known",
+    "presentParticiple": "knowing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "say",
+    "infinitive": "say",
+    "thirdPersonSingular": "says",
+    "pastSimple": "said",
+    "pastParticiple": "said",
+    "presentParticiple": "saying",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "tell",
+    "infinitive": "tell",
+    "thirdPersonSingular": "tells",
+    "pastSimple": "told",
+    "pastParticiple": "told",
+    "presentParticiple": "telling",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "feel",
+    "infinitive": "feel",
+    "thirdPersonSingular": "feels",
+    "pastSimple": "felt",
+    "pastParticiple": "felt",
+    "presentParticiple": "feeling",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "become",
+    "infinitive": "become",
+    "thirdPersonSingular": "becomes",
+    "pastSimple": "became",
+    "pastParticiple": "become",
+    "presentParticiple": "becoming",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "run",
+    "infinitive": "run",
+    "thirdPersonSingular": "runs",
+    "pastSimple": "ran",
+    "pastParticiple": "run",
+    "presentParticiple": "running",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "bring",
+    "infinitive": "bring",
+    "thirdPersonSingular": "brings",
+    "pastSimple": "brought",
+    "pastParticiple": "brought",
+    "presentParticiple": "bringing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "sit",
+    "infinitive": "sit",
+    "thirdPersonSingular": "sits",
+    "pastSimple": "sat",
+    "pastParticiple": "sat",
+    "presentParticiple": "sitting",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "stand",
+    "infinitive": "stand",
+    "thirdPersonSingular": "stands",
+    "pastSimple": "stood",
+    "pastParticiple": "stood",
+    "presentParticiple": "standing",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "lose",
+    "infinitive": "lose",
+    "thirdPersonSingular": "loses",
+    "pastSimple": "lost",
+    "pastParticiple": "lost",
+    "presentParticiple": "losing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "pay",
+    "infinitive": "pay",
+    "thirdPersonSingular": "pays",
+    "pastSimple": "paid",
+    "pastParticiple": "paid",
+    "presentParticiple": "paying",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "meet",
+    "infinitive": "meet",
+    "thirdPersonSingular": "meets",
+    "pastSimple": "met",
+    "pastParticiple": "met",
+    "presentParticiple": "meeting",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "keep",
+    "infinitive": "keep",
+    "thirdPersonSingular": "keeps",
+    "pastSimple": "kept",
+    "pastParticiple": "kept",
+    "presentParticiple": "keeping",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "hold",
+    "infinitive": "hold",
+    "thirdPersonSingular": "holds",
+    "pastSimple": "held",
+    "pastParticiple": "held",
+    "presentParticiple": "holding",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "hear",
+    "infinitive": "hear",
+    "thirdPersonSingular": "hears",
+    "pastSimple": "heard",
+    "pastParticiple": "heard",
+    "presentParticiple": "hearing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "let",
+    "infinitive": "let",
+    "thirdPersonSingular": "lets",
+    "pastSimple": "let",
+    "pastParticiple": "let",
+    "presentParticiple": "letting",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "put",
+    "infinitive": "put",
+    "thirdPersonSingular": "puts",
+    "pastSimple": "put",
+    "pastParticiple": "put",
+    "presentParticiple": "putting",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "mean",
+    "infinitive": "mean",
+    "thirdPersonSingular": "means",
+    "pastSimple": "meant",
+    "pastParticiple": "meant",
+    "presentParticiple": "meaning",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "set",
+    "infinitive": "set",
+    "thirdPersonSingular": "sets",
+    "pastSimple": "set",
+    "pastParticiple": "set",
+    "presentParticiple": "setting",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "build",
+    "infinitive": "build",
+    "thirdPersonSingular": "builds",
+    "pastSimple": "built",
+    "pastParticiple": "built",
+    "presentParticiple": "building",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "understand",
+    "infinitive": "understand",
+    "thirdPersonSingular": "understands",
+    "pastSimple": "understood",
+    "pastParticiple": "understood",
+    "presentParticiple": "understanding",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "speak",
+    "infinitive": "speak",
+    "thirdPersonSingular": "speaks",
+    "pastSimple": "spoke",
+    "pastParticiple": "spoken",
+    "presentParticiple": "speaking",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "grow",
+    "infinitive": "grow",
+    "thirdPersonSingular": "grows",
+    "pastSimple": "grew",
+    "pastParticiple": "grown",
+    "presentParticiple": "growing",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "fall",
+    "infinitive": "fall",
+    "thirdPersonSingular": "falls",
+    "pastSimple": "fell",
+    "pastParticiple": "fallen",
+    "presentParticiple": "falling",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "drive",
+    "infinitive": "drive",
+    "thirdPersonSingular": "drives",
+    "pastSimple": "drove",
+    "pastParticiple": "driven",
+    "presentParticiple": "driving",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "break",
+    "infinitive": "break",
+    "thirdPersonSingular": "breaks",
+    "pastSimple": "broke",
+    "pastParticiple": "broken",
+    "presentParticiple": "breaking",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "catch",
+    "infinitive": "catch",
+    "thirdPersonSingular": "catches",
+    "pastSimple": "caught",
+    "pastParticiple": "caught",
+    "presentParticiple": "catching",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "throw",
+    "infinitive": "throw",
+    "thirdPersonSingular": "throws",
+    "pastSimple": "threw",
+    "pastParticiple": "thrown",
+    "presentParticiple": "throwing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "fly",
+    "infinitive": "fly",
+    "thirdPersonSingular": "flies",
+    "pastSimple": "flew",
+    "pastParticiple": "flown",
+    "presentParticiple": "flying",
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "wear",
+    "infinitive": "wear",
+    "thirdPersonSingular": "wears",
+    "pastSimple": "wore",
+    "pastParticiple": "worn",
+    "presentParticiple": "wearing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "draw",
+    "infinitive": "draw",
+    "thirdPersonSingular": "draws",
+    "pastSimple": "drew",
+    "pastParticiple": "drawn",
+    "presentParticiple": "drawing",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "choose",
+    "infinitive": "choose",
+    "thirdPersonSingular": "chooses",
+    "pastSimple": "chose",
+    "pastParticiple": "chosen",
+    "presentParticiple": "choosing",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "forget",
+    "infinitive": "forget",
+    "thirdPersonSingular": "forgets",
+    "pastSimple": "forgot",
+    "pastParticiple": "forgotten",
+    "presentParticiple": "forgetting",
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "gather",
+    "infinitive": "gather",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "explain",
+    "infinitive": "explain",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "ring",
+    "infinitive": "ring",
+    "thirdPersonSingular": "rings",
+    "pastSimple": "rang",
+    "pastParticiple": "rung",
+    "presentParticiple": "ringing",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "purr",
+    "infinitive": "purr",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "waste",
+    "infinitive": "waste",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "show",
+    "infinitive": "show",
+    "thirdPersonSingular": "shows",
+    "pastSimple": "showed",
+    "pastParticiple": "shown",
+    "presentParticiple": "showing",
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "explore",
+    "infinitive": "explore",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "raise",
+    "infinitive": "raise",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "wash",
+    "infinitive": "wash",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "investigate",
+    "infinitive": "investigate",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "solve",
+    "infinitive": "solve",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "support",
+    "infinitive": "support",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "criticize",
+    "infinitive": "criticize",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "join",
+    "infinitive": "join",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "organize",
+    "infinitive": "organize",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "fix",
+    "infinitive": "fix",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "provide",
+    "infinitive": "provide",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "DITRANSITIVE"]
+  },
+  {
+    "token": "enter",
+    "infinitive": "enter",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "clean",
+    "infinitive": "clean",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "drink",
+    "infinitive": "drink",
+    "thirdPersonSingular": "drinks",
+    "pastSimple": "drank",
+    "pastParticiple": "drunk",
+    "presentParticiple": "drinking",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "pour",
+    "infinitive": "pour",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "boil",
+    "infinitive": "boil",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "save",
+    "infinitive": "save",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "govern",
+    "infinitive": "govern",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "wield",
+    "infinitive": "wield",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "answer",
+    "infinitive": "answer",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "knock",
+    "infinitive": "knock",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "park",
+    "infinitive": "park",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "cross",
+    "infinitive": "cross",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "share",
+    "infinitive": "share",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "develop",
+    "infinitive": "develop",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "serve",
+    "infinitive": "serve",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "order",
+    "infinitive": "order",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "fold",
+    "infinitive": "fold",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "shake",
+    "infinitive": "shake",
+    "thirdPersonSingular": "shakes",
+    "pastSimple": "shook",
+    "pastParticiple": "shaken",
+    "presentParticiple": "shaking",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "nod",
+    "infinitive": "nod",
+    "regular": true,
+    "transitivity": ["INTRANSITIVE"]
+  },
+  {
+    "token": "recognize",
+    "infinitive": "recognize",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "pet",
+    "infinitive": "pet",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  },
+  {
+    "token": "feed",
+    "infinitive": "feed",
+    "thirdPersonSingular": "feeds",
+    "pastSimple": "fed",
+    "pastParticiple": "fed",
+    "presentParticiple": "feeding",
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "expand",
+    "infinitive": "expand",
+    "regular": true,
+    "transitivity": ["TRANSITIVE", "INTRANSITIVE"]
+  },
+  {
+    "token": "release",
+    "infinitive": "release",
+    "regular": true,
+    "transitivity": ["TRANSITIVE"]
+  }
+]

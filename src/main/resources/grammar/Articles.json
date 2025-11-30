@@ -1,0 +1,17 @@
+[
+  {
+    "token": "the",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["SINGULAR", "PLURAL"]
+  },
+  {
+    "token": "a",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "an",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["SINGULAR"]
+  }
+]

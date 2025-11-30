@@ -1,0 +1,1979 @@
+[
+  {
+    "token": "exist",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "exist"
+    }
+  },
+  {
+    "token": "represent",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "represent"
+    }
+  },
+  {
+    "token": "like",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "like"
+    }
+  },
+  {
+    "token": "love",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "love"
+    }
+  },
+  {
+    "token": "enjoy",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "enjoy"
+    }
+  },
+  {
+    "token": "play",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "play"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "work",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "work"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "dance",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "dance"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "finish",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "finish"
+    }
+  },
+  {
+    "token": "visit",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "visit"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0
+    }
+  },
+  {
+    "token": "complete",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "complete"
+    }
+  },
+  {
+    "token": "study",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "study"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0
+    }
+  },
+  {
+    "token": "travel",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "travel"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "help",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "help"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "celebrate",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "celebrate"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "arrive",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "arrive"
+    }
+  },
+  {
+    "token": "graduate",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "graduate"
+    }
+  },
+  {
+    "token": "walk",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "walk"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "cook",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "cook"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "wait",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "wait"
+    },
+    "actionsUpon": {
+      "want": 0.0,
+      "need": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "try": 0.0
+    }
+  },
+  {
+    "token": "practice",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "practice"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "bake",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "bake"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "deliver",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "deliver"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "wrap",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "wrap"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "plant",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "plant"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0
+    }
+  },
+  {
+    "token": "perform",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "perform"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "practice": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "want",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "want"
+    }
+  },
+  {
+    "token": "learn",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "learn"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "laugh",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "laugh"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "listen",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "listen"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0
+    }
+  },
+  {
+    "token": "depend",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "depend"
+    }
+  },
+  {
+    "token": "look",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "look"
+    }
+  },
+  {
+    "token": "end",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "end"
+    }
+  },
+  {
+    "token": "pass",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "pass"
+    }
+  },
+  {
+    "token": "receive",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "receive"
+    }
+  },
+  {
+    "token": "open",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "open"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "close",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "close"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "call",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "call"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "use",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "use"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "start",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "start"
+    }
+  },
+  {
+    "token": "turn",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "turn"
+    }
+  },
+  {
+    "token": "ask",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "ask"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "need",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "need"
+    }
+  },
+  {
+    "token": "try",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "try"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "change",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "change"
+    }
+  },
+  {
+    "token": "move",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "move"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "live",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "live"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "continue": 0.0
+    }
+  },
+  {
+    "token": "believe",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "believe"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "talk",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "talk"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "appear",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "appear"
+    }
+  },
+  {
+    "token": "continue",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "continue"
+    }
+  },
+  {
+    "token": "create",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "create"
+    },
+    "actionsUpon": {
+        "finish": 0.0,
+        "enjoy": 0.0,
+        "love": 0.0,
+        "like": 0.0,
+        "start": 0.0,
+        "begin": 0.0,
+        "continue": 0.0,
+        "stop": 0.0,
+        "learn": 0.0
+    }
+  },
+  {
+    "token": "offer",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "offer"
+    }
+  },
+  {
+    "token": "consider",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "consider"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "happen",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "happen"
+    }
+  },
+  {
+    "token": "remember",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "remember"
+    }
+  },
+  {
+    "token": "follow",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "follow"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "stop",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "stop"
+    }
+  },
+  {
+    "token": "read",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "read"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0
+    }
+  },
+  {
+    "token": "sleep",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "sleep"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "go",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "go"
+    }
+  },
+  {
+    "token": "leave",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "leave"
+    }
+  },
+  {
+    "token": "eat",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "eat"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "sing",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "sing"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "swim",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "swim"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "have",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "have"
+    },
+    "actionsUpon": {
+      "continue": 0.0
+    }
+  },
+  {
+    "token": "do",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "do"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "teach",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "teach"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "begin",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "begin"
+    }
+  },
+  {
+    "token": "spend",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "spend"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "give",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "give"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "take",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "take"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "make",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "make"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "complete": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "help": 0.0,
+      "learn": 0.0,
+      "try": 0.0
+    }
+  },
+  {
+    "token": "write",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "write"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "send",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "send"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "get",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "get"
+    }
+  },
+  {
+    "token": "buy",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "buy"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "find",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "find"
+    }
+  },
+  {
+    "token": "think",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "think"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "come",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "come"
+    }
+  },
+  {
+    "token": "see",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "see"
+    }
+  },
+  {
+    "token": "know",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "know"
+    }
+  },
+  {
+    "token": "say",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "say"
+    }
+  },
+  {
+    "token": "tell",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "tell"
+    }
+  },
+  {
+    "token": "feel",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "feel"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "become",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "become"
+    }
+  },
+  {
+    "token": "run",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "run"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0
+    }
+  },
+  {
+    "token": "bring",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "bring"
+    }
+  },
+  {
+    "token": "sit",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "sit"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "stand",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "stand"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "lose",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "lose"
+    },
+    "actionsUpon": {
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "pay",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "pay"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "meet",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "meet"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "keep",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "keep"
+    },
+    "actionsUpon": {
+    }
+  },
+  {
+    "token": "hold",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "hold"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "hear",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "hear"
+    }
+  },
+  {
+    "token": "let",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "let"
+    }
+  },
+  {
+    "token": "put",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "put"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "mean",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "mean"
+    }
+  },
+  {
+    "token": "set",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "set"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "build",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "build"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "understand",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "understand"
+    },
+    "actionsUpon": {
+      "begin": 0.0,
+      "start": 0.0
+    }
+  },
+  {
+    "token": "speak",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "speak"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "grow",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "grow"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "keep": 0.0
+    }
+  },
+  {
+    "token": "fall",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "fall"
+    },
+    "actionsUpon": {
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "drive",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "drive"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "break",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "break"
+    },
+    "actionsUpon": {
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "catch",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "catch"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "throw",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "throw"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "fly",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "fly"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0
+    }
+  },
+  {
+    "token": "wear",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "wear"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "draw",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "draw"
+    },
+    "actionsUpon": {
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "practice": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "choose",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "choose"
+    },
+    "actionsUpon": {
+      "finish": 0.0
+    }
+  },
+  {
+    "token": "forget",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "forget"
+    },
+    "actionsUpon": {
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "gather",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "gather"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "explain",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "explain"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0,
+      "learn": 0.0
+    }
+  },
+  {
+    "token": "ring",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "ring"
+    },
+    "actionsUpon": {
+      "hear": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "purr",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "purr"
+    },
+    "actionsUpon": {
+      "hear": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "waste",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "waste"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0
+    }
+  },
+  {
+    "token": "show",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "show"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "explore",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "explore"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "raise",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "raise"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "wash",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "wash"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "investigate",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "investigate"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "solve",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "solve"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "support",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "support"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0,
+      "start": 0.0,
+      "begin": 0.0
+    }
+  },
+  {
+    "token": "criticize",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "criticize"
+    },
+    "actionsUpon": {
+      "continue": 0.0,
+      "stop": 0.0,
+      "start": 0.0,
+      "begin": 0.0
+    }
+  },
+  {
+    "token": "join",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "join"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0
+    }
+  },
+  {
+    "token": "organize",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "organize"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "fix",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "fix"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "provide",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "provide"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "enter",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "enter"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "clean",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "clean"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "drink",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "drink"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "pour",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "pour"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "boil",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "boil"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "save",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "save"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "govern",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "govern"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "wield",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "wield"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "answer",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "answer"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0
+    }
+  },
+  {
+    "token": "knock",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "knock"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "hear": 0.0
+    }
+  },
+  {
+    "token": "park",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "park"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "cross",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "cross"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "share",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "share"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0
+    }
+  },
+  {
+    "token": "develop",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "develop"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "serve",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "serve"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "order",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "order"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0
+    }
+  },
+  {
+    "token": "fold",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "fold"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "help": 0.0
+    }
+  },
+  {
+    "token": "shake",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "shake"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "nod",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "nod"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "recognize",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "recognize"
+    },
+    "actionsUpon": {
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "pet",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "pet"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "enjoy": 0.0,
+      "love": 0.0,
+      "like": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0
+    }
+  },
+  {
+    "token": "feed",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "feed"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0
+    }
+  },
+  {
+    "token": "expand",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "expand"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "keep": 0.0
+    }
+  },
+  {
+    "token": "release",
+    "grammarToken": {
+      "type": "VERB",
+      "value": "release"
+    },
+    "actionsUpon": {
+      "finish": 0.0,
+      "start": 0.0,
+      "begin": 0.0,
+      "continue": 0.0,
+      "stop": 0.0,
+      "want": 0.0,
+      "need": 0.0,
+      "try": 0.0,
+      "help": 0.0
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "token": "one",
+    "numeral": "1",
+    "number": "SINGULAR"
+  },
+  {
+    "token": "two",
+    "numeral": "2",
+    "number": "PLURAL"
+  },
+  {
+    "token": "three",
+    "numeral": "3",
+    "number": "PLURAL"
+  },
+  {
+    "token": "four",
+    "numeral": "4",
+    "number": "PLURAL"
+  },
+  {
+    "token": "five",
+    "numeral": "5",
+    "number": "PLURAL"
+  },
+  {
+    "token": "six",
+    "numeral": "6",
+    "number": "PLURAL"
+  },
+  {
+    "token": "seven",
+    "numeral": "7",
+    "number": "PLURAL"
+  },
+  {
+    "token": "eight",
+    "numeral": "8",
+    "number": "PLURAL"
+  },
+  {
+    "token": "nine",
+    "numeral": "9",
+    "number": "PLURAL"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "token": "to"
+  },
+  {
+    "token": "in"
+  },
+  {
+    "token": "at"
+  },
+  {
+    "token": "from"
+  },
+  {
+    "token": "for"
+  },
+  {
+    "token": "with"
+  },
+  {
+    "token": "on"
+  },
+  {
+    "token": "of"
+  },
+  {
+    "token": "about"
+  },
+  {
+    "token": "under"
+  },
+  {
+    "token": "around"
+  },
+  {
+    "token": "by"
+  },
+  {
+    "token": "over"
+  },
+  {
+    "token": "during"
+  },
+  {
+    "token": "through"
+  }
+]

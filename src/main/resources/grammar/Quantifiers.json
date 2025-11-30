@@ -1,0 +1,107 @@
+[
+  {
+    "token": "all",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "any",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["SINGULAR", "PLURAL"]
+  },
+  {
+    "token": "some",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["SINGULAR", "PLURAL"]
+  },
+  {
+    "token": "no",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["SINGULAR", "PLURAL"]
+  },
+  {
+    "token": "a lot of",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "plenty of",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "less",
+    "countabilities": ["UNCOUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "lots of",
+    "countabilities": ["COUNTABLE", "UNCOUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "many",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "a few",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "several",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "a number of",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "fewer",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "few",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "a couple of",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "much",
+    "countabilities": ["UNCOUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "a little",
+    "countabilities": ["UNCOUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "a bit of",
+    "countabilities": ["UNCOUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "an amount of",
+    "countabilities": ["UNCOUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "little",
+    "countabilities": ["UNCOUNTABLE"],
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "every",
+    "countabilities": ["COUNTABLE"],
+    "numbers": ["SINGULAR"]
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "token": "I",
+    "subjective": "I",
+    "objective": "me",
+    "possessive": "my",
+    "person": "FIRST",
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "we",
+    "subjective": "we",
+    "objective": "us",
+    "possessive": "our",
+    "person": "FIRST",
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "you",
+    "subjective": "you",
+    "objective": "you",
+    "possessive": "your",
+    "person": "SECOND",
+    "numbers": ["SINGULAR", "PLURAL"]
+  },
+  {
+    "token": "he",
+    "subjective": "he",
+    "objective": "him",
+    "possessive": "his",
+    "person": "THIRD",
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "she",
+    "subjective": "she",
+    "objective": "her",
+    "possessive": "her",
+    "person": "THIRD",
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "it",
+    "subjective": "it",
+    "objective": "it",
+    "possessive": "its",
+    "person": "THIRD",
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "they",
+    "subjective": "they",
+    "objective": "them",
+    "possessive": "their",
+    "person": "THIRD",
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "this",
+    "subjective": "this",
+    "objective": "this",
+    "possessive": "this",
+    "person": "THIRD",
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "these",
+    "subjective": "these",
+    "objective": "these",
+    "possessive": "these",
+    "person": "THIRD",
+    "numbers": ["PLURAL"]
+  },
+  {
+    "token": "that",
+    "subjective": "that",
+    "objective": "that",
+    "possessive": "that",
+    "person": "THIRD",
+    "numbers": ["SINGULAR"]
+  },
+  {
+    "token": "those",
+    "subjective": "those",
+    "objective": "those",
+    "possessive": "those",
+    "person": "THIRD",
+    "numbers": ["PLURAL"]
+  }
+]
